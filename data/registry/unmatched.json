@@ -1,4 +1,12 @@
 {
-  "trials": [],
+  "trials": [
+    {
+      "nct": "NCT07961694",
+      "title": "Artificial Intelligence Automated Telephone Consultations for Week 1 Post Surgery Cataract Surgery Patients",
+      "sponsor": "Ufonia",
+      "known_company": false,
+      "found": "2026-11-30"
+    }
+  ],
   "fda": []
 }
