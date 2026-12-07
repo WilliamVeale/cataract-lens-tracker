@@ -200,7 +200,7 @@
   },
   "NCT05364983": {
     "title": "Clinical Study to Evaluate the LensGen® Juvene® Intraocular Lens",
-    "status": "NOT_YET_RECRUITING",
+    "status": "UNKNOWN",
     "sponsor": "LensGen, Inc.",
     "phases": [
       "NA"
@@ -230,7 +230,7 @@
   },
   "NCT05438732": {
     "title": "Multicenter Clinical Study of the SING-IMT in Patients with Late-stage AMD",
-    "status": "RECRUITING",
+    "status": "UNKNOWN",
     "sponsor": "VisionCare, Inc.",
     "phases": [
       "NA"
@@ -378,14 +378,14 @@
   },
   "NCT06105190": {
     "title": "Clinical Study to Evaluate Clinical Outcomes of LuxSmart IOL as Compared With LuxGood IOL",
-    "status": "ACTIVE_NOT_RECRUITING",
+    "status": "COMPLETED",
     "sponsor": "Cutting Edge SAS",
     "phases": [
       "NA"
     ],
     "start_date": "2023-06-21",
-    "primary_completion_date": "2025-04",
-    "completion_date": "2025-04",
+    "primary_completion_date": "2025-02-25",
+    "completion_date": "2025-02-25",
     "enrollment": 251,
     "enrollment_type": "ACTUAL",
     "countries": [

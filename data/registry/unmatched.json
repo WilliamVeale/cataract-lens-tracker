@@ -1,4 +1,41 @@
 {
-  "trials": [],
-  "fda": []
+  "trials": [
+    {
+      "nct": "NCT07961694",
+      "title": "Artificial Intelligence Automated Telephone Consultations for Week 1 Post Surgery Cataract Surgery Patients",
+      "sponsor": "Ufonia",
+      "known_company": false,
+      "found": "2026-11-30"
+    }
+  ],
+  "fda": [
+    {
+      "id": "P160055 S050",
+      "pma": "P160055",
+      "supplement": "S050",
+      "decision_date": "2026-11-19",
+      "trade_name": "LIGHT ADJUSTABLE LENS (LAL) AND LIGHT DELIVERY DEVICE (LDD)",
+      "applicant": "Rxsight, Inc.",
+      "product_code": "PZK",
+      "supplement_reason": "Change Design/Components/Specifications/Material",
+      "maybe_for": [
+        "rxsight-lal"
+      ],
+      "found": "2026-12-07"
+    },
+    {
+      "id": "P200020 S014",
+      "pma": "P200020",
+      "supplement": "S014",
+      "decision_date": "2026-11-19",
+      "trade_name": "SBL-3 Multifocal Intraocular Lens",
+      "applicant": "Lenstec, Inc.",
+      "product_code": "MFK",
+      "supplement_reason": "Labeling Change - PAS",
+      "maybe_for": [
+        "clearview-3"
+      ],
+      "found": "2026-12-07"
+    }
+  ]
 }
